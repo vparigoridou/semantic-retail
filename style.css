@@ -34,10 +34,10 @@ button { font: inherit; font-variation-settings: inherit; color: inherit; backgr
 .title { font-weight: 600; font-size: 40px; line-height: 1.23; letter-spacing: -.03em; text-align: center; }
 .lead { margin: 13px auto 0; font-weight: 100; font-size: 27.473px; line-height: 1.23; letter-spacing: -.02em; text-align: center; }
 
-.cta { display: flex; align-items: center; gap: 4px; width: 225.75px; height: 61.5px; padding-left: 17.6px; border-radius: 5.25px; background: var(--orange); color: #fff; font-weight: 600; font-size: 17.25px; letter-spacing: -.05em; white-space: nowrap; }
+.cta { display: flex; align-items: center; gap: 4px; width: 225.75px; height: 61.5px; padding-left: 17.6px; border-radius: 5.25px; background: var(--orange); color: #fff; font-weight: 600; font-size: 17.25px; letter-spacing: -.03em; white-space: nowrap; }
 .cta img { flex: none; transform: rotate(-90deg); }
 .cta:hover { background: #d56300; }
-.cta-red { width: 209.23px; height: 57px; padding-left: 16.3px; background: var(--red); font-size: 15.988px; }
+.cta-red { width: 198px; height: 57px; padding-left: 16.3px; background: var(--red); font-size: 15.988px; }
 .cta-red:hover { background: #980303; }
 .cta-navy { padding-left: 25.1px; background: var(--navy); }
 .cta-navy:hover { background: #18265b; }
